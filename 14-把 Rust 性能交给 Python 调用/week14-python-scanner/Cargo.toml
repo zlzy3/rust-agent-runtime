@@ -1,0 +1,24 @@
+[package]
+name = "week14-python-scanner"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "week14_python_scanner"
+crate-type = ["cdylib", "rlib"]
+
+[features]
+default = []
+extension-module = ["pyo3/extension-module"]
+
+[dependencies]
+aho-corasick = "1"
+thiserror = "2"
+pyo3 = "0.30"
+
+[dev-dependencies]
+criterion = "0.5"
+
+[[bench]]
+name = "scan"
+harness = false

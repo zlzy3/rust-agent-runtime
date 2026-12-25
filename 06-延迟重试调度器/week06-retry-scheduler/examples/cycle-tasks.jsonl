@@ -1,0 +1,3 @@
+{"id":"a","kind":"echo","input":"A","dependencies":["c"],"history":["pending"]}
+{"id":"b","kind":"echo","input":"B","dependencies":["a"],"history":["pending"]}
+{"id":"c","kind":"echo","input":"C","dependencies":["b"],"history":["pending"]}

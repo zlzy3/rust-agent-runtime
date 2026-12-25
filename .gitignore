@@ -1,0 +1,10 @@
+target/
+.venv/
+__pycache__/
+*.pyc
+*.db
+week12-audit.jsonl
+week12-audit.jsonl.head
+week12-demo.jsonl
+week12-demo.jsonl.head
+week15-live-journal.json

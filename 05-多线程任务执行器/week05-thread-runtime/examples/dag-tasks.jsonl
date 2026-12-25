@@ -1,0 +1,4 @@
+{"id":"fetch","kind":"echo","input":"获取素材","dependencies":[],"history":["pending"]}
+{"id":"parse","kind":"echo","input":"解析素材","dependencies":["fetch"],"history":["pending"]}
+{"id":"render","kind":"wait","input":"10","dependencies":["parse"],"history":["pending"]}
+{"id":"audit","kind":"echo","input":"检查素材","dependencies":["fetch"],"history":["pending"]}

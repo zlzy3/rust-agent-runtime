@@ -1,0 +1,3 @@
+{"id":"task-001","kind":"echo","input":"hello rust","history":["pending","running","succeeded"]}
+{"id":"task-002","kind":"wait","input":"10","history":["pending"]}
+{"id":"task-003","kind":"fail","input":"模拟执行失败","history":["pending","running","failed"]}

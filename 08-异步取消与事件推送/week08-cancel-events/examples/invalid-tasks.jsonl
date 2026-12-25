@@ -1,0 +1,6 @@
+{"id":"task-001","kind":"echo","input":"valid","history":["pending"]}
+{"id":"task-001","kind":"echo","input":"duplicate","history":["pending"]}
+{"id":"task-003","kind":"wait","input":"abc","history":["pending"]}
+{"id":"task-004","kind":"echo","input":"bad history","history":["pending","succeeded"]}
+{"id":"task-005","kind":"unknown","input":"bad kind","history":["pending"]}
+{"id":"task-006","kind":"echo","input":"bad json","history":["pending"]

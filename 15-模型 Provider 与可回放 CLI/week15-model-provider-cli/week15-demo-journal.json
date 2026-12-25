@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "calls": [
+    {
+      "sequence": 1,
+      "prompt": "请检索 Rust async 的学习资料",
+      "timeout_ms": 20,
+      "result": {
+        "outcome": "unavailable"
+      }
+    },
+    {
+      "sequence": 2,
+      "prompt": "请检索 Rust async 的学习资料",
+      "timeout_ms": 20,
+      "result": {
+        "outcome": "text",
+        "data": "{\"action\":\"call_tool\",\"name\":\"search\",\"arguments\":{\"query\":\"Rust async\",\"limit\":3}}"
+      }
+    }
+  ]
+}

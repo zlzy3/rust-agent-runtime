@@ -1,0 +1,4 @@
+{"id":"alpha","kind":"echo","dependencies":[],"input":"task alpha","history":["pending"]}
+{"id":"beta","kind":"echo","dependencies":[],"input":"task beta","history":["pending"]}
+{"id":"delta","kind":"echo","dependencies":[],"input":"task delta","history":["pending"]}
+{"id":"gamma","kind":"echo","dependencies":[],"input":"task gamma","history":["pending"]}

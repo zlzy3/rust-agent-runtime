@@ -1,0 +1,2 @@
+{"id":"fetch","kind":"echo","input":"获取","dependencies":[],"history":["pending"]}
+{"id":"render","kind":"echo","input":"渲染","dependencies":["fetch","fetch"],"history":["pending"]}

@@ -1,0 +1,15 @@
+[package]
+name = "week13-log-scanner"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+aho-corasick = "1"
+thiserror = "2"
+
+[dev-dependencies]
+criterion = "0.5"
+
+[[bench]]
+name = "scan"
+harness = false
